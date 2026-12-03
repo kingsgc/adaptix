@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "AdaptixAI",
+    "slug": "adaptix-ai",
+    "version": "1.0.0",
+    "platforms": [
+      "android"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "scheme": "adaptix-ai",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "extra": {
+      "router": {},
+      "supabaseUrl": "https://yuthnhklsowcguvolkxn.supabase.co",
+      "eas": {
+        "projectId": "665f6907-8474-4a7b-ad9d-68ec02267838"
+      }
+    },
+    "android": {
+      "splash": {
+        "image": "./assets/images/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff"
+      },
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "DETECT_SCREEN_CAPTURE"
+      ],
+      "package": "com.musbahubello.drapp"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "mb001"
+  }
+}
